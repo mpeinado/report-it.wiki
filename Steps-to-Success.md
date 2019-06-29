@@ -1,3 +1,10 @@
+## Things to Remember
+Google It
+We'll be working with open source teachnologies that have tons of support online. If you don't know how to do something, google it. 
+
+Don't be afraid to make mistakes
+Working on a new technology can be a daunting and scary task. The most important thing is just to try thing out. Do not be afraid to make mistakes. Making mistakes is one of the most important ways to learn.   
+
 ## Fundamentals
 ### HTML
 [Great YouTube Playlist for HTML Basics](https://www.youtube.com/playlist?list=PL4cUxeGkcC9ibZ2TSBaGGNrgh4ZgYE6Cc) 
